@@ -1,0 +1,174 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #97703d;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+  }
+
+
+.producto {
+  display: flex;
+  flex-wrap: wrap; /* 🔹 Permite que se acomoden si no entra en una línea */
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 15px;
+  padding: 10px 15px;
+  margin: 10px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  overflow: hidden; /* 🔹 Evita que algo se salga del div */
+}
+.producto img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.info {
+  flex: 1;
+  padding: 0 15px;
+}
+.nombre {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.precio {
+  color: #666;
+  font-size: 0.95em;
+}
+.subtotal {
+  font-weight: bold;
+  font-size: 1em;
+  color: #222;
+  min-width: 120px;
+  text-align: right;
+  margin-right: 10px;
+}
+
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.controles button {
+  background-color: #ff9800;
+  border: none;
+  color: white;
+  font-size: 1.2em;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.controles button:hover {
+  background-color: #e68900;
+}
+
+.cantidad {
+  font-size: 1.1em;
+  min-width: 30px;
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+}
+  .cantidad {
+    min-width: 30px;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  #total,
+  #totalProd {
+    text-align: right;
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #fafafa;
+   
+    
+  }
+
+
+  #compartir {
+    display: block;
+    margin: 20px auto 0;
+    font-size: 28px;
+    background: #4902ce;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    transition: background 0.02s;
+    border: none;
+  }
+
+  #compartir:hover {
+
+    background: #3c02a8;
+  }
+
+  /* Estilos para la pantalla de selección */
+  #selectorCliente {
+    text-align: center;
+    margin-top: 100px;
+  }
+
+  #selectorCliente button {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    color: white;
+  }
+
+  #clienteBtn {
+    background-color: #007bff;
+  }
+
+  #negocioBtn {
+    background-color: #28a745;
+  }
+  .titulo-logo {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 15px;
+margin-bottom: 30px;
+}
+.titulo-logo h1 {
+font-size: 32px;
+margin: 0;
+color: #fafafa;
+}
+.logo {
+height: 120px;
+width: auto;
+}
+h2{color: #fafafa}
+#recargar {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    z-index: 1000;
+  }
+  
+  #recargar:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+  }
